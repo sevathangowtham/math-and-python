@@ -1,0 +1,8 @@
+## 1) Arithmetic and Number Properties
+   1.1 – Understanding the order of operations (BODMAS)
+
+## 2) number propeties 
+
+## Lesson 02.2 – Associative Property
+  Lesson 02.2 – Associative Property
+  
