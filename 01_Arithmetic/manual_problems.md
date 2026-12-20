@@ -89,7 +89,65 @@ suptraction will change the result
 
 ### 02.3 – Distributive Property
   
+  understanding concept
 
+  3 * (5 + 5)
+
+  first we have to solve alwas inside bracket.
+
+  (5 + 5 ) = 10
+
+  3 * 10 = 100
+
+  formula = a(b+c)=ab+ac
+
+  (2 *2) + (2 * 5)
+  4 + 10
+  = 14
+
+### the sa,e fpr subtraction.
+
+a(b-c) = (a - b) + (a -c)
+
+### identity property
+
+an identity element is a number that doesnaot change the another number when we perform the another operation.
+formula 
+        a + 0 = a
+A is nuber were i can give the 10 
+       
+       10 + 0 = 10 
+
+    it will return the same number again
+
+    10 * 1 = 10
+
+*Important distinction*
+when we multiply by 0 the answer can be change.
+
+Multiplicative Identity
+     a * 1 = a
+      
+      10 * 0 = 0
+## inverce property
+
+an inverse property is operation or value bring us back to identity elements.
+
+formula is 
+    a + (-a) = 0
+    20 + (-20) = 0
+
+*B. Multiplicative Inverse*
+
+a * 1 / a = 1 
+
+a != 0
+
+10 / 1 * 10 = 1
+```
+Additive inverse	0
+Multiplicative inverse	1
+```
 
   
 

@@ -50,3 +50,29 @@ result2 = (a * b) + (a * c)
 
 print(result1)
 print(result2)
+
+# identity property 
+
+a = 15
+
+# Additive identity
+print(a + 0)
+
+# Multiplicative identity
+print(a * 1)
+
+# Multiplying by zero
+print(a * 0)
+
+# inverse property
+
+a = 10
+
+# Additive inverse
+result1 = a + (-a)
+
+# Multiplicative inverse
+result2 = a * (1 / a)
+
+print(result1)
+print(result2)
