@@ -76,3 +76,15 @@ result2 = a * (1 / a)
 
 print(result1)
 print(result2)
+
+#-------------------------------------------------------------------------------------------
+
+# 3.1 – Understanding Fractions
+
+numerator = 1 
+dinominator = 4
+total = 20 
+
+result = (numerator * total) / dinominator
+print(result)
+

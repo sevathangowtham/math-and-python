@@ -105,7 +105,7 @@ suptraction will change the result
   4 + 10
   = 14
 
-### the sa,e fpr subtraction.
+### the same fpr subtraction.
 
 a(b-c) = (a - b) + (a -c)
 
@@ -148,7 +148,39 @@ a != 0
 Additive inverse	0
 Multiplicative inverse	1
 ```
+## Topic 3.1 – Understanding Fractions
 
-  
+let imagine i have pizza divided into 4 equel pieces and i eat 1 pieces 
+which means 
+     1 / 4
+### unerstand the formula 
+
+a / b
+- (a) = Numerator (top number)
+- (b) = Denominator (bottom number)
+- (b != 0)
+
+### 2. How do we calculate a fraction?
+
+
+lets say i have 20 chocolates find on-fourth of them 
+
+
+in mathemeticaly 
+
+     1 / 4 * 20
+
+     1 * 20 = 20 
+
+     = 20 / 4 
+     =5 
+
+### Genaral formula 
+
+```a /b * n = a * n / b  ```
+
+## 3.2 – Equivalent Fractions
+
+Equivalent fractions are fractions that look different but represent the same value.
 
       
